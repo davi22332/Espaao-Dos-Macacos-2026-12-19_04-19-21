@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0f3bdaaf63393a4789606bc9050ba7f, type: 3}
+  m_Name: MenuPrefabRefs
+  m_EditorClassIdentifier: MacacosNoEspaco.Runtime::MacacosNoEspaco.Menu.MenuPrefabRefs
+  mainMenu: {fileID: 5085206551685043900, guid: 49e4343c19ecd1a4ca48187678342a8b, type: 3}
+  background: {fileID: 8986772324174392769, guid: f8a462dc6ced1814caf4551cc7c70910, type: 3}
+  newGameCountry: {fileID: 3261829358887293038, guid: fd08a0e8ab9a05c4ea29e5695d06d7b6, type: 3}
+  newGameProfile: {fileID: 7875758406626667022, guid: 21bd822518e8a4c4492c2914351a068d, type: 3}
